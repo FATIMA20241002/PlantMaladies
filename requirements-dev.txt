@@ -1,0 +1,6 @@
+# Outils pour les notebooks (entraînement et évaluation), pas utilisés dans Docker
+-r requirements.txt
+scikit-learn==1.10.0
+matplotlib==3.11.2
+pandas==3.1.2
+jupyter==1.1.1

@@ -1,0 +1,26 @@
+# Projet 09 - Détection de maladies des plantes par image
+# Versions figées. Installation : pip install -r requirements.txt
+# PyTorch en version CPU (plus léger) :
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# IA
+torch==2.14.1
+torchvision==0.29.2
+numpy==2.5.5
+pillow==13.0.0
+
+# API
+fastapi==0.166.0
+uvicorn==0.56.0
+python-multipart==0.0.34
+pydantic==2.14.4
+pydantic-settings==2.16.4
+
+# Interface
+streamlit==1.68.0
+requests==2.34.2
+
+# Tests
+pytest==9.2.0
+pytest-cov==7.1.0
+httpx==0.29.0

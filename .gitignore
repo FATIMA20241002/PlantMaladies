@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Secrets et configuration locale
+.env
+
+# Données et modèles (trop lourds pour Git)
+data/raw/
+data/processed/
+models/*.pt
+models/*.pth
+
+# Système
+.DS_Store
+Thumbs.db
