@@ -1,0 +1,122 @@
+{
+  "dataset": "PlantVillage (images couleur)",
+  "source": "https://github.com/spMohanty/PlantVillage-Dataset",
+  "licence": "CC BY-SA 4.0",
+  "citation": "Hughes, D. P., & Salathé, M. (2015). An open access repository of images on plant health to enable the development of mobile disease diagnostics. arXiv:1511.08060",
+  "date_telechargement": "2026-12-10",
+  "especes": [
+    "Apple",
+    "Corn_(maize)",
+    "Potato",
+    "Tomato"
+  ],
+  "nb_classes": 21,
+  "nb_images": 27335,
+  "classes": [
+    {
+      "classe": "Apple___Apple_scab",
+      "nom_lisible": "Apple - Apple scab",
+      "nb_images": 630
+    },
+    {
+      "classe": "Apple___Black_rot",
+      "nom_lisible": "Apple - Black rot",
+      "nb_images": 621
+    },
+    {
+      "classe": "Apple___Cedar_apple_rust",
+      "nom_lisible": "Apple - Cedar apple rust",
+      "nb_images": 275
+    },
+    {
+      "classe": "Apple___healthy",
+      "nom_lisible": "Apple - healthy",
+      "nb_images": 1645
+    },
+    {
+      "classe": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+      "nom_lisible": "Corn (maize) - Cercospora leaf spot Gray leaf spot",
+      "nb_images": 513
+    },
+    {
+      "classe": "Corn_(maize)___Common_rust_",
+      "nom_lisible": "Corn (maize) - Common rust",
+      "nb_images": 1192
+    },
+    {
+      "classe": "Corn_(maize)___Northern_Leaf_Blight",
+      "nom_lisible": "Corn (maize) - Northern Leaf Blight",
+      "nb_images": 985
+    },
+    {
+      "classe": "Corn_(maize)___healthy",
+      "nom_lisible": "Corn (maize) - healthy",
+      "nb_images": 1162
+    },
+    {
+      "classe": "Potato___Early_blight",
+      "nom_lisible": "Potato - Early blight",
+      "nb_images": 1000
+    },
+    {
+      "classe": "Potato___Late_blight",
+      "nom_lisible": "Potato - Late blight",
+      "nb_images": 1000
+    },
+    {
+      "classe": "Potato___healthy",
+      "nom_lisible": "Potato - healthy",
+      "nb_images": 152
+    },
+    {
+      "classe": "Tomato___Bacterial_spot",
+      "nom_lisible": "Tomato - Bacterial spot",
+      "nb_images": 2127
+    },
+    {
+      "classe": "Tomato___Early_blight",
+      "nom_lisible": "Tomato - Early blight",
+      "nb_images": 1000
+    },
+    {
+      "classe": "Tomato___Late_blight",
+      "nom_lisible": "Tomato - Late blight",
+      "nb_images": 1909
+    },
+    {
+      "classe": "Tomato___Leaf_Mold",
+      "nom_lisible": "Tomato - Leaf Mold",
+      "nb_images": 952
+    },
+    {
+      "classe": "Tomato___Septoria_leaf_spot",
+      "nom_lisible": "Tomato - Septoria leaf spot",
+      "nb_images": 1771
+    },
+    {
+      "classe": "Tomato___Spider_mites Two-spotted_spider_mite",
+      "nom_lisible": "Tomato - Spider mites Two-spotted spider mite",
+      "nb_images": 1676
+    },
+    {
+      "classe": "Tomato___Target_Spot",
+      "nom_lisible": "Tomato - Target Spot",
+      "nb_images": 1404
+    },
+    {
+      "classe": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "nom_lisible": "Tomato - Tomato Yellow Leaf Curl Virus",
+      "nb_images": 5357
+    },
+    {
+      "classe": "Tomato___Tomato_mosaic_virus",
+      "nom_lisible": "Tomato - Tomato mosaic virus",
+      "nb_images": 373
+    },
+    {
+      "classe": "Tomato___healthy",
+      "nom_lisible": "Tomato - healthy",
+      "nb_images": 1591
+    }
+  ]
+}
