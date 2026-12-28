@@ -1,0 +1,13 @@
+{
+  "classe": "Tomato___Early_blight",
+  "plante": "Tomate",
+  "nom": "Tomate - Alternariose",
+  "sain": false,
+  "nom_scientifique": "Alternaria solani",
+  "symptomes": "Taches brunes avec des anneaux concentriques (aspect de « cible ») et un halo jaune, d'abord sur les vieilles feuilles ; les feuilles jaunissent et tombent.",
+  "causes": "Champignon présent dans le sol et les débris. Favorisé par la chaleur, l'humidité et les plantes affaiblies.",
+  "traitements": "Retirer les feuilles atteintes du bas ; fongicides homologués selon les recommandations locales.",
+  "prevention": "Paillage du sol, arrosage au pied, rotation des cultures, tuteurage pour aérer les plants.",
+  "source": "https://plantvillage.psu.edu/topics/tomato/infos",
+  "avertissement": "Outil d'aide à la décision : demandez l'avis d'un technicien agricole avant tout traitement."
+}

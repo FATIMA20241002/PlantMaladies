@@ -1,0 +1,13 @@
+{
+  "classe": "Apple___Apple_scab",
+  "plante": "Pomme",
+  "nom": "Pommier - Tavelure",
+  "sain": false,
+  "nom_scientifique": "Venturia inaequalis",
+  "symptomes": "Taches vert olive à brun foncé, d'aspect velouté, sur la face supérieure des feuilles ; les feuilles très touchées jaunissent et tombent. Les fruits présentent des taches noires liégeuses et peuvent se crevasser.",
+  "causes": "Champignon qui hiverne dans les feuilles mortes tombées au sol. Les spores sont libérées au printemps et l'infection est favorisée par un temps frais et humide (feuillage mouillé plusieurs heures).",
+  "traitements": "Fongicides préventifs (soufre, cuivre ou produits homologués) appliqués du débourrement à la fin de la floraison, surtout avant les périodes de pluie, selon les recommandations locales.",
+  "prevention": "Ramasser et détruire les feuilles tombées à l'automne, tailler pour aérer l'arbre, choisir des variétés résistantes à la tavelure.",
+  "source": "https://plantvillage.psu.edu/topics/apple/infos",
+  "avertissement": "Outil d'aide à la décision : demandez l'avis d'un technicien agricole avant tout traitement."
+}

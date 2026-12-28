@@ -1,0 +1,13 @@
+{
+  "classe": "Tomato___Target_Spot",
+  "plante": "Tomate",
+  "nom": "Tomate - Corynesporiose (tache cible)",
+  "sain": false,
+  "nom_scientifique": "Corynespora cassiicola",
+  "symptomes": "Taches brunes avec des anneaux concentriques et parfois un halo jaune, sur les feuilles, les tiges et les fruits.",
+  "causes": "Champignon favorisé par un temps chaud et très humide et par un feuillage dense.",
+  "traitements": "Retirer les feuilles atteintes ; fongicides homologués selon les recommandations locales.",
+  "prevention": "Aérer les plants (taille, espacement), éviter de mouiller le feuillage, rotation des cultures.",
+  "source": "https://plantvillage.psu.edu/topics/tomato/infos",
+  "avertissement": "Outil d'aide à la décision : demandez l'avis d'un technicien agricole avant tout traitement."
+}

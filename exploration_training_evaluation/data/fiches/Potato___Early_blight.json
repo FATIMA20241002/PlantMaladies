@@ -1,0 +1,13 @@
+{
+  "classe": "Potato___Early_blight",
+  "plante": "Pomme de terre",
+  "nom": "Pomme de terre - Alternariose",
+  "sain": false,
+  "nom_scientifique": "Alternaria solani",
+  "symptomes": "Taches brunes à noires avec des anneaux concentriques (aspect de « cible »), souvent entourées d'un halo jaune, d'abord sur les vieilles feuilles du bas.",
+  "causes": "Champignon qui survit dans le sol et les débris de plantes. Favorisé par l'alternance de périodes humides et sèches et par des plantes affaiblies (stress, manque d'azote).",
+  "traitements": "Retirer les feuilles atteintes ; fongicides homologués (par exemple à base de cuivre) selon les recommandations locales.",
+  "prevention": "Rotation des cultures de 2 à 3 ans, fertilisation équilibrée, arrosage au pied, élimination des débris.",
+  "source": "https://plantvillage.psu.edu/topics/potato/infos",
+  "avertissement": "Outil d'aide à la décision : demandez l'avis d'un technicien agricole avant tout traitement."
+}

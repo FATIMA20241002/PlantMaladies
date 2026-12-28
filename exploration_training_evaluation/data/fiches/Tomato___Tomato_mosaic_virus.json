@@ -1,0 +1,13 @@
+{
+  "classe": "Tomato___Tomato_mosaic_virus",
+  "plante": "Tomate",
+  "nom": "Tomate - Virus de la mosaïque (ToMV)",
+  "sain": false,
+  "nom_scientifique": "Tomato mosaic virus",
+  "symptomes": "Mosaïque de zones vert clair et vert foncé sur les feuilles, feuilles déformées ou filiformes, croissance ralentie.",
+  "causes": "Virus très stable transmis par contact : mains, outils, semences infectées et débris de plantes.",
+  "traitements": "Aucun traitement curatif : arracher et détruire les plants atteints, désinfecter les outils et se laver les mains.",
+  "prevention": "Semences saines, variétés résistantes, hygiène des outils, ne pas fumer près des plants (le tabac peut transmettre des virus proches).",
+  "source": "https://plantvillage.psu.edu/topics/tomato/infos",
+  "avertissement": "Outil d'aide à la décision : demandez l'avis d'un technicien agricole avant tout traitement."
+}

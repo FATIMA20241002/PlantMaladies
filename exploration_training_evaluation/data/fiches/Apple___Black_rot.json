@@ -1,0 +1,13 @@
+{
+  "classe": "Apple___Black_rot",
+  "plante": "Pomme",
+  "nom": "Pommier - Pourriture noire",
+  "sain": false,
+  "nom_scientifique": "Botryosphaeria obtusa",
+  "symptomes": "Sur les feuilles : petites taches violacées qui s'agrandissent avec un centre brun clair et une bordure violette (aspect « œil de grenouille »). Sur les fruits : pourriture brune puis noire, fruits momifiés. Chancres sur les branches.",
+  "causes": "Champignon qui survit dans les fruits momifiés, les chancres et le bois mort. Les infections ont lieu par temps chaud et humide, souvent via des blessures.",
+  "traitements": "Retirer les fruits momifiés et tailler le bois mort ou chancreux ; fongicides homologués pendant la saison selon les recommandations locales.",
+  "prevention": "Taille sanitaire en hiver, élimination des débris de taille, éviter les blessures sur l'arbre.",
+  "source": "https://plantvillage.psu.edu/topics/apple/infos",
+  "avertissement": "Outil d'aide à la décision : demandez l'avis d'un technicien agricole avant tout traitement."
+}

@@ -1,0 +1,13 @@
+{
+  "classe": "Tomato___Late_blight",
+  "plante": "Tomate",
+  "nom": "Tomate - Mildiou",
+  "sain": false,
+  "nom_scientifique": "Phytophthora infestans",
+  "symptomes": "Grandes taches brun-vert d'aspect huileux sur les feuilles et les tiges, duvet blanc sous la feuille par temps humide ; fruits avec des plaques brunes et dures.",
+  "causes": "Oomycète qui se propage très rapidement par temps frais et humide ; les spores voyagent avec le vent et l'eau.",
+  "traitements": "Agir rapidement : arracher et détruire les plants atteints (ne pas composter), fongicides homologués en préventif selon les recommandations locales.",
+  "prevention": "Éviter de mouiller le feuillage, bien espacer et tuteurer, abriter les plants de la pluie, ne pas planter près des pommes de terre.",
+  "source": "https://plantvillage.psu.edu/topics/tomato/infos",
+  "avertissement": "Outil d'aide à la décision : demandez l'avis d'un technicien agricole avant tout traitement."
+}

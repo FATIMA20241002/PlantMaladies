@@ -1,0 +1,13 @@
+{
+  "classe": "Corn_(maize)___Common_rust_",
+  "plante": "Maïs",
+  "nom": "Maïs - Rouille commune",
+  "sain": false,
+  "nom_scientifique": "Puccinia sorghi",
+  "symptomes": "Petites pustules brun-rouge poudreuses, allongées, sur les deux faces de la feuille ; elles deviennent noirâtres en fin de saison.",
+  "causes": "Champignon dont les spores sont transportées par le vent sur de longues distances. Favorisé par des températures modérées et une forte humidité.",
+  "traitements": "En général, pas de traitement sur maïs grain ; fongicides homologués seulement en cas d'attaque précoce et forte sur variété sensible.",
+  "prevention": "Utiliser des variétés résistantes, semer à la bonne date.",
+  "source": "https://plantvillage.psu.edu/topics/corn-maize/infos",
+  "avertissement": "Outil d'aide à la décision : demandez l'avis d'un technicien agricole avant tout traitement."
+}

@@ -1,0 +1,13 @@
+{
+  "classe": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+  "plante": "Tomate",
+  "nom": "Tomate - Virus de l'enroulement jaune (TYLCV)",
+  "sain": false,
+  "nom_scientifique": "Tomato yellow leaf curl virus",
+  "symptomes": "Feuilles petites, enroulées vers le haut et jaunies sur les bords ; plante rabougrie et forte baisse de la production.",
+  "causes": "Virus transmis par l'aleurode (mouche blanche Bemisia tabaci).",
+  "traitements": "Aucun traitement curatif contre le virus : arracher les plants atteints et lutter contre les aleurodes (filets, pièges jaunes, insecticides homologués).",
+  "prevention": "Plants sains, filets anti-insectes, variétés tolérantes, désherbage autour de la culture.",
+  "source": "https://plantvillage.psu.edu/topics/tomato/infos",
+  "avertissement": "Outil d'aide à la décision : demandez l'avis d'un technicien agricole avant tout traitement."
+}

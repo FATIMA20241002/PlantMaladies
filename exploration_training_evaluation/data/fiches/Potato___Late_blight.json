@@ -1,0 +1,13 @@
+{
+  "classe": "Potato___Late_blight",
+  "plante": "Pomme de terre",
+  "nom": "Pomme de terre - Mildiou",
+  "sain": false,
+  "nom_scientifique": "Phytophthora infestans",
+  "symptomes": "Taches vert foncé à brunes, d'aspect huileux, qui s'étendent rapidement ; par temps humide, un duvet blanc apparaît sous la feuille. Les tubercules peuvent pourrir.",
+  "causes": "Oomycète (micro-organisme proche des champignons) qui se propage très vite par temps frais et humide. Maladie responsable de la grande famine d'Irlande.",
+  "traitements": "Agir vite : retirer et détruire les plants atteints, fongicides homologués (anti-mildiou, par exemple à base de cuivre) selon les recommandations locales.",
+  "prevention": "Plants sains certifiés, variétés résistantes, buttage des tubercules, éviter d'arroser le feuillage, surveiller pendant les périodes humides.",
+  "source": "https://plantvillage.psu.edu/topics/potato/infos",
+  "avertissement": "Outil d'aide à la décision : demandez l'avis d'un technicien agricole avant tout traitement."
+}

@@ -1,0 +1,13 @@
+{
+  "classe": "Tomato___Bacterial_spot",
+  "plante": "Tomate",
+  "nom": "Tomate - Gale bactérienne",
+  "sain": false,
+  "nom_scientifique": "Xanthomonas spp.",
+  "symptomes": "Petites taches brun foncé, d'aspect gras, parfois entourées de jaune, sur les feuilles ; sur les fruits, petites taches liégeuses en relief.",
+  "causes": "Bactéries transmises par les semences et plants infectés, et propagées par les éclaboussures d'eau, la pluie et les manipulations. Favorisé par un temps chaud et humide.",
+  "traitements": "Produits à base de cuivre homologués en préventif ; retirer les plants très atteints.",
+  "prevention": "Semences et plants sains, rotation des cultures, éviter l'arrosage par aspersion, ne pas manipuler les plants mouillés.",
+  "source": "https://plantvillage.psu.edu/topics/tomato/infos",
+  "avertissement": "Outil d'aide à la décision : demandez l'avis d'un technicien agricole avant tout traitement."
+}
