@@ -1,12 +1,14 @@
 # Détection de maladies des plantes par image
 
-Projet 09 - Groupe 2 : Ibtissam Dhim, Aya El Ghailani, Fatima Zahraa El Khayati
+Projet 09 - Groupe 2 : Ibtissam Dhimen, Aya El Ghailani, Fatima Zahraa El Khayati
+
 Encadrant : Othman Yedri Bakkali
+
 
 Application qui diagnostique une maladie foliaire à partir d'une photo de feuille :
 classe probable, score de confiance, top 3, fiche informative, et alerte si l'image est incertaine.
 
-## Structure du dépôt
+# Structure du dépôt
 
 ```
 plant-disease-app/
