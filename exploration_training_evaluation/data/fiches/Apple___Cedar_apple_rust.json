@@ -1,0 +1,13 @@
+{
+  "classe": "Apple___Cedar_apple_rust",
+  "plante": "Pomme",
+  "nom": "Pommier - Rouille grillagée (rouille du genévrier)",
+  "sain": false,
+  "nom_scientifique": "Gymnosporangium juniperi-virginianae",
+  "symptomes": "Taches jaune-orangé vif sur la face supérieure des feuilles, souvent bordées de rouge ; à la face inférieure apparaissent de petites structures en forme de tubes qui libèrent des spores.",
+  "causes": "Champignon qui a besoin de deux hôtes : le genévrier (cèdre rouge) et le pommier. Les spores produites sur les genévriers au printemps, par temps humide, infectent les pommiers voisins.",
+  "traitements": "Fongicides préventifs homologués du stade bouton rose jusqu'après la floraison dans les zones à risque.",
+  "prevention": "Éviter de planter des pommiers près des genévriers, retirer les galles sur les genévriers proches, choisir des variétés résistantes.",
+  "source": "https://plantvillage.psu.edu/topics/apple/infos",
+  "avertissement": "Outil d'aide à la décision : demandez l'avis d'un technicien agricole avant tout traitement."
+}

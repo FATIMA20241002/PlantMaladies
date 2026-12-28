@@ -1,0 +1,13 @@
+{
+  "classe": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+  "plante": "Maïs",
+  "nom": "Maïs - Cercosporiose (tache grise)",
+  "sain": false,
+  "nom_scientifique": "Cercospora zeae-maydis",
+  "symptomes": "Lésions rectangulaires grises à brun clair, allongées et limitées par les nervures de la feuille ; elles peuvent se rejoindre et faire sécher toute la feuille.",
+  "causes": "Champignon qui survit dans les résidus de culture de maïs. Favorisé par une forte humidité, des brouillards ou rosées prolongés et des températures chaudes.",
+  "traitements": "Fongicides foliaires homologués si la maladie apparaît tôt sur une variété sensible, selon les recommandations locales.",
+  "prevention": "Rotation des cultures, enfouissement ou gestion des résidus, variétés tolérantes.",
+  "source": "https://plantvillage.psu.edu/topics/corn-maize/infos",
+  "avertissement": "Outil d'aide à la décision : demandez l'avis d'un technicien agricole avant tout traitement."
+}

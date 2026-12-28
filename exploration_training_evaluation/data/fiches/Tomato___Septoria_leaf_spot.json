@@ -1,0 +1,13 @@
+{
+  "classe": "Tomato___Septoria_leaf_spot",
+  "plante": "Tomate",
+  "nom": "Tomate - Septoriose",
+  "sain": false,
+  "nom_scientifique": "Septoria lycopersici",
+  "symptomes": "Nombreuses petites taches rondes (1 à 3 mm) au centre gris clair et à bordure foncée, avec de minuscules points noirs, d'abord sur les feuilles du bas.",
+  "causes": "Champignon qui survit dans les débris de plantes ; propagé par les éclaboussures d'eau. Favorisé par un temps humide et chaud.",
+  "traitements": "Retirer les feuilles atteintes ; fongicides homologués selon les recommandations locales.",
+  "prevention": "Rotation des cultures, paillage, arrosage au pied, élimination des débris en fin de saison.",
+  "source": "https://plantvillage.psu.edu/topics/tomato/infos",
+  "avertissement": "Outil d'aide à la décision : demandez l'avis d'un technicien agricole avant tout traitement."
+}

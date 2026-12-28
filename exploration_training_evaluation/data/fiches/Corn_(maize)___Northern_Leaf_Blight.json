@@ -1,0 +1,13 @@
+{
+  "classe": "Corn_(maize)___Northern_Leaf_Blight",
+  "plante": "Maïs",
+  "nom": "Maïs - Helminthosporiose du Nord",
+  "sain": false,
+  "nom_scientifique": "Exserohilum turcicum",
+  "symptomes": "Longues lésions elliptiques gris-vert à brun clair, en forme de cigare (2,5 à 15 cm), qui commencent souvent sur les feuilles du bas.",
+  "causes": "Champignon qui survit dans les résidus de maïs. Favorisé par un temps modérément chaud et humide avec des rosées prolongées.",
+  "traitements": "Fongicides foliaires homologués si la maladie progresse vers les feuilles supérieures avant ou pendant la floraison.",
+  "prevention": "Variétés résistantes, rotation des cultures, gestion des résidus.",
+  "source": "https://plantvillage.psu.edu/topics/corn-maize/infos",
+  "avertissement": "Outil d'aide à la décision : demandez l'avis d'un technicien agricole avant tout traitement."
+}

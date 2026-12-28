@@ -1,0 +1,13 @@
+{
+  "classe": "Apple___healthy",
+  "plante": "Pomme",
+  "nom": "Pommier - Feuille saine",
+  "sain": true,
+  "nom_scientifique": null,
+  "symptomes": "Feuille verte et uniforme, sans taches, sans jaunissement anormal ni déformation.",
+  "causes": "Aucune maladie détectée.",
+  "traitements": "Aucun traitement nécessaire.",
+  "prevention": "Continuer la surveillance régulière, arroser au pied plutôt que sur le feuillage, garder un bon espacement entre les plants et retirer les débris végétaux.",
+  "source": "https://plantvillage.psu.edu/topics/apple/infos",
+  "avertissement": "Outil d'aide à la décision : demandez l'avis d'un technicien agricole avant tout traitement."
+}

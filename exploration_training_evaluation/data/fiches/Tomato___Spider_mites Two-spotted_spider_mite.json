@@ -1,0 +1,13 @@
+{
+  "classe": "Tomato___Spider_mites Two-spotted_spider_mite",
+  "plante": "Tomate",
+  "nom": "Tomate - Acariens (tétranyque à deux points)",
+  "sain": false,
+  "nom_scientifique": "Tetranychus urticae",
+  "symptomes": "Petits points jaunes ou blancs sur les feuilles, qui prennent un aspect bronzé ou desséché ; fines toiles sous les feuilles en cas de forte infestation.",
+  "causes": "Ce n'est pas une maladie mais un ravageur : un acarien minuscule qui pique les cellules des feuilles. Favorisé par un temps chaud et sec.",
+  "traitements": "Pulvériser de l'eau sous les feuilles, utiliser des acaricides homologués ou des prédateurs naturels (acariens prédateurs).",
+  "prevention": "Surveiller le dessous des feuilles, éviter le stress hydrique, favoriser les auxiliaires.",
+  "source": "https://plantvillage.psu.edu/topics/tomato/infos",
+  "avertissement": "Outil d'aide à la décision : demandez l'avis d'un technicien agricole avant tout traitement."
+}

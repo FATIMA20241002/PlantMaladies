@@ -1,0 +1,13 @@
+{
+  "classe": "Tomato___Leaf_Mold",
+  "plante": "Tomate",
+  "nom": "Tomate - Cladosporiose (moisissure olive)",
+  "sain": false,
+  "nom_scientifique": "Passalora fulva (Cladosporium fulvum)",
+  "symptomes": "Taches jaune pâle sur la face supérieure des feuilles et, en dessous, un feutrage vert olive à brun ; les feuilles se dessèchent.",
+  "causes": "Champignon favorisé par une humidité de l'air très élevée (plus de 85 %), surtout en serre peu aérée.",
+  "traitements": "Aérer la serre, retirer les feuilles atteintes ; fongicides homologués si nécessaire.",
+  "prevention": "Bonne ventilation, éviter l'humidité excessive, espacer les plants, variétés résistantes.",
+  "source": "https://plantvillage.psu.edu/topics/tomato/infos",
+  "avertissement": "Outil d'aide à la décision : demandez l'avis d'un technicien agricole avant tout traitement."
+}
