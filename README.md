@@ -1,51 +1,158 @@
 # Détection de maladies des plantes par image
 
-Projet 09 - Groupe 2 : Ibtissam Dhimen, Aya El Ghailani, Fatima Zahraa El Khayati
+**Projet 09 - Groupe 2** : Ibtissam Dhim · Aya El Ghailani · Fatima Zahraa El Khayati
+**Encadrant** : Othman Yedri Bakkali
 
-Encadrant : Othman Yedri Bakkali
+Application web qui diagnostique une maladie foliaire à partir de la photo d'une feuille
+(tomate, pomme de terre, maïs, pommier : 21 classes). Elle renvoie la maladie probable, un score
+de confiance, les 3 classes les plus probables et une fiche informative, et elle **signale les
+diagnostics incertains** au lieu de se tromper avec assurance.
 
+> Outil d'aide à la décision : il ne remplace pas l'avis d'un technicien agricole.
 
-Application qui diagnostique une maladie foliaire à partir d'une photo de feuille :
-classe probable, score de confiance, top 3, fiche informative, et alerte si l'image est incertaine.
+## Architecture
 
-# Structure du dépôt
+Quatre couches indépendantes :
+
+| Couche | Dossier | Rôle |
+|---|---|---|
+| Interface | `ui/` | page Streamlit qui appelle l'API avec `requests` (ne charge jamais le modèle) |
+| API | `api/` | FastAPI : routes, validation des fichiers, erreurs HTTP, Swagger |
+| IA | `core/` | prétraitement, prédiction, règle d'incertitude, fiches maladies |
+| Données / modèle | `data/`, `models/`, `training/` | données, fiches JSON, modèle versionné, entraînement |
 
 ```
 plant-disease-app/
-├── api/        main.py, routes.py, schemas.py, config.py
-├── core/       preprocessing.py, predictor.py, uncertainty.py
-├── ui/         app.py (Streamlit)
-├── data/       fiches/*.json, download_data.py
-├── models/     mobilenetv2_v1.0.pt, model_card.json
-├── notebooks/  01_exploration, 02_training, 03_evaluation
-├── tests/      test_api.py, test_core.py
-├── docs/       UML, rapport
+├── api/          main.py, routes.py, schemas.py, config.py
+├── core/         preprocessing.py, predictor.py, uncertainty.py, models.py, disease_info.py
+├── ui/           app.py (Streamlit)
+├── training/     prepare_data.py, dataset.py, train.py, evaluate.py
+├── data/         download_data.py, fiches/*.json, splits/*.csv, real_photos/, hors_sujet/
+├── models/       mobilenetv2_v1.0.pt (Release GitHub), model_card.json
+├── notebooks/    01_exploration, 02_training, 03_evaluation
+├── tests/        test_api.py, test_core.py, test_training.py
+├── docs/         uml/ (PlantUML + images), cahier des charges, rapport
 ├── Dockerfile.api, Dockerfile.ui, docker-compose.yml
-└── requirements.txt, README.md, .env.example
+└── requirements*.txt, download_model.py, .env.example
 ```
 
 ## Installation (développement)
 
+Python 3.12 ou 3.13 obligatoire (numpy 2.5 et scikit-learn 1.10 ne fonctionnent plus en 3.11).
+
 ```bash
 python -m venv .venv
-source .venv/bin/activate          # Windows : .venv\Scripts\activate
+source .venv/bin/activate              # Windows : .venv\Scripts\activate
 pip install -r requirements-dev.txt
-cp .env.example .env               # Windows : copy .env.example .env
-python data/download_data.py       # télécharge les 4 espèces retenues (21 classes)
+cp .env.example .env                   # Windows : copy .env.example .env
 ```
 
-## Données
+## 1. Données
 
-PlantVillage (Hughes & Salathé, 2015), licence CC BY-SA 4.0 :
+PlantVillage (Hughes & Salathé, 2015), licence **CC BY-SA 4.0** :
 https://github.com/spMohanty/PlantVillage-Dataset
-Sous-ensemble retenu : tomate, pomme de terre, maïs, pomme (21 classes, 27 335 images).
+Sous-ensemble retenu : 4 espèces, 21 classes, 27 335 images (Git doit être installé).
 
-## Lancement avec Docker
+```bash
+python data/download_data.py           # environ 465 Mo, quelques dizaines de secondes
+python -m training.prepare_data        # retire les doublons, découpage stratifié 70 / 15 / 15
+```
 
-À compléter en semaine 2 : `docker compose up`
+Les classes sont très déséquilibrées (152 à 5 357 images) : découpage stratifié, perte pondérée
+et F1 macro comme métrique principale.
 
-## Règles Git
+## 2. Entraînement (Google Colab, GPU)
 
-- Une branche par fonctionnalité (`feature/api-diagnose`, `feature/ui-streamlit`...)
-- Pull request relue par une autre membre avant la fusion dans `main`
-- Chacune commite son propre travail, avec des messages clairs
+Ouvrir `notebooks/02_training.ipynb` dans Colab (Exécution > Modifier le type d'exécution > GPU),
+cloner le dépôt, télécharger les données, puis exécuter. Ou en ligne de commande :
+
+```bash
+python -m training.train --arch mobilenet_v2
+python -m training.train --arch efficientnet_b0
+python -m training.evaluate --model models/mobilenetv2_v1.0.pt \
+    --real-dir data/real_photos --ood-dir data/hors_sujet --write-card
+```
+
+`evaluate` calcule le F1 par classe, la matrice de confusion, le temps d'inférence et le **seuil
+d'incertitude** conseillé, à recopier dans `.env` (`UNCERTAINTY_THRESHOLD`).
+Le modèle retenu est publié dans une Release GitHub puis récupéré avec :
+
+```bash
+python download_model.py --url https://github.com/FATIMA20241002/PlantMaladies/releases/download/v1.0/mobilenetv2_v1.0.pt
+```
+
+## 3. Lancer l'application
+
+```bash
+uvicorn api.main:app --reload          # API      : http://localhost:8000/docs
+streamlit run ui/app.py                # interface : http://localhost:8501
+```
+
+Sans modèle (développement, démonstration) : `MODEL_PATH=dummy` dans `.env` lance un **modèle
+factice** (image verte = diagnostic sûr, autre image = diagnostic incertain).
+
+### Avec Docker
+
+```bash
+docker compose up --build              # API sur le port 8000, interface sur le port 8501
+MODEL_PATH=dummy docker compose up --build   # démonstration sans modèle
+```
+
+## API
+
+| Méthode | Endpoint | Rôle | Erreurs |
+|---|---|---|---|
+| POST | `/plants/diagnose` | classe, confiance, top 3, `uncertain` | 400 format/fichier vide · 413 > 5 Mo · 422 image illisible ou trop petite · 503 modèle absent |
+| GET | `/plants/classes` | classes reconnues | 503 |
+| GET | `/plants/info/{class}` | fiche : symptômes, causes, traitements, source | 404 classe inconnue |
+| GET | `/health` | état de l'API et version du modèle | 503 modèle non chargé |
+
+Exemple de réponse de `/plants/diagnose` :
+
+```json
+{
+  "prediction": "Tomato___Late_blight",
+  "label": "Tomate - Mildiou",
+  "healthy": false,
+  "confidence": 0.93,
+  "uncertain": false,
+  "message": "Maladie probable détectée. Consultez la fiche et demandez l'avis d'un expert avant tout traitement.",
+  "top3": [
+    {"class": "Tomato___Late_blight", "label": "Tomate - Mildiou", "confidence": 0.93},
+    {"class": "Tomato___Early_blight", "label": "Tomate - Alternariose", "confidence": 0.05},
+    {"class": "Tomato___healthy", "label": "Tomate - Feuille saine", "confidence": 0.01}
+  ],
+  "model_version": "mobilenetv2-v1.0",
+  "inference_ms": 84
+}
+```
+
+**Règle d'incertitude** : `uncertain = true` si la confiance est sous le seuil (0,6 par défaut,
+calibré sur la validation) ou si l'écart entre les deux premières classes est inférieur à 0,15.
+
+## Tests
+
+```bash
+pytest                                 # 50 tests, couverture de api/ et core/ affichée
+```
+
+Cas couverts : image valide (JPEG, PNG), image hors sujet (incertaine), PDF, fichier vide,
+image corrompue ou tronquée, GIF déguisé en JPEG, image 1 × 1, fichier de 6 Mo, modèle absent,
+vrai modèle PyTorch, fiches maladies, découpage des données.
+
+## Équipe
+
+| Membre | Rôle | Fichiers principaux |
+|---|---|---|
+| Ibtissam Dhim | Data / modèle | `data/download_data.py`, `data/fiches/`, `training/`, `core/models.py`, `notebooks/` |
+| Aya El Ghailani | Backend | `api/`, `core/preprocessing.py`, `core/predictor.py`, `core/uncertainty.py`, `tests/` |
+| Fatima Zahraa El Khayati | Chef de projet / DevOps + interface | `ui/app.py`, Docker, `docs/uml/`, `download_model.py`, README |
+
+Règles Git : une branche par fonctionnalité, pull request relue par une autre membre avant la
+fusion dans `main`, chacune commite son propre travail.
+
+## Limites
+
+PlantVillage contient des photos de feuilles isolées sur fond uni, prises en laboratoire : les
+performances baissent sur des photos prises au champ. Cette baisse est mesurée avec les photos
+réelles de l'équipe (`data/real_photos/`) et présentée dans le rapport.
