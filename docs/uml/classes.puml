@@ -1,0 +1,84 @@
+@startuml classes
+' Diagramme de classes - Projet 09 (Groupe 2)
+' Responsable : Fatima Zahraa El Khayati
+skinparam shadowing false
+skinparam classAttributeIconSize 0
+hide empty members
+
+package "api" {
+  class Settings {
+    model_path : str
+    fiches_dir : str
+    uncertainty_threshold : float
+    uncertainty_margin : float
+    max_upload_mb : float
+    max_upload_bytes() : int
+  }
+  class "routes (FastAPI)" as Routes {
+    + diagnose(file) : DiagnosisResult
+    + list_classes() : ClassesResponse
+    + disease_info(class) : DiseaseInfo
+    + health() : HealthStatus
+  }
+  class DiagnosisResult <<Pydantic>> {
+    prediction : str
+    label : str
+    healthy : bool
+    confidence : float
+    uncertain : bool
+    message : str
+    top3 : list[ClassScore]
+    model_version : str
+    inference_ms : int
+  }
+  class ClassScore <<Pydantic>> {
+    class : str
+    label : str
+    confidence : float
+  }
+}
+
+package "core" {
+  class ImagePreprocessor {
+    size : int = 224
+    mean, std
+    + load(data : bytes) : Image
+    + to_array(img : Image) : ndarray
+  }
+  abstract class BasePredictor {
+    classes : list[str]
+    version : str
+    + predict_proba(batch) : ndarray
+    + predict(batch, k) : list[(classe, proba)]
+  }
+  class TorchPredictor {
+    arch : str
+    model : nn.Module
+    + predict_proba(batch) : ndarray
+  }
+  class DummyPredictor {
+    + predict_proba(batch) : ndarray
+  }
+  class UncertaintyPolicy {
+    threshold : float = 0.6
+    min_margin : float = 0.15
+    + is_uncertain(probas) : bool
+  }
+  class DiseaseInfoRepository {
+    directory : Path
+    + classes() : list[str]
+    + get(classe) : dict
+    + name(classe) : str
+  }
+}
+
+BasePredictor <|-- TorchPredictor
+BasePredictor <|-- DummyPredictor
+Routes ..> Settings
+Routes --> ImagePreprocessor
+Routes --> BasePredictor
+Routes --> UncertaintyPolicy
+Routes --> DiseaseInfoRepository
+Routes ..> DiagnosisResult : <<crée>>
+DiagnosisResult *-- "3" ClassScore
+@enduml

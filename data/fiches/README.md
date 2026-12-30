@@ -1,16 +1,14 @@
 # Fiches maladies
 
-Un fichier JSON par classe, nommé comme la classe PlantVillage (ex. `Tomato___Late_blight.json`) :
+Un fichier JSON par classe (21), nommé comme la classe PlantVillage, par exemple `Tomato___Late_blight.json` :
 
-```json
-{
-  "classe": "Tomato___Late_blight",
-  "nom": "Mildiou de la tomate",
-  "symptomes": "...",
-  "causes": "...",
-  "traitements": "...",
-  "source": "https://..."
-}
-```
+| Champ | Contenu |
+|---|---|
+| `classe`, `plante`, `nom` | identifiant, plante, nom affiché en français |
+| `nom_scientifique` | agent responsable (vide pour les feuilles saines) |
+| `sain` | `true` pour les classes « healthy » |
+| `symptomes`, `causes`, `traitements`, `prevention` | texte affiché dans l'interface |
+| `source` | page PlantVillage (Penn State) de la plante |
+| `avertissement` | rappel : demander l'avis d'un technicien avant tout traitement |
 
-Responsable : Ibtissam Dhim (semaine 2).
+Responsable : Ibtissam Dhimen.

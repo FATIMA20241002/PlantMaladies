@@ -2,7 +2,7 @@
 Règle d'incertitude : l'application doit dire honnêtement quand elle n'est pas sûre.
 
 Projet 09 - Détection de maladies des plantes par image (Groupe 2)
-Responsable : Aya El Ghailani (Backend) - seuil calibré par Ibtissam Dhim
+Responsable : Aya El Ghailani (Backend) - seuil calibré par Ibtissam Dhimen
 (training/evaluate.py écrit la valeur conseillée dans models/model_card.json).
 
 Une prédiction est « incertaine » si :

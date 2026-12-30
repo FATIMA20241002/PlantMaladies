@@ -2,7 +2,7 @@
 Préparation des données : suppression des doublons + découpage stratifié 70 / 15 / 15.
 
 Projet 09 - Détection de maladies des plantes par image (Groupe 2)
-Responsable : Ibtissam Dhim (Data / modèle)
+Responsable : Ibtissam Dhimen (Data / modèle)
 
 Utilisation (depuis la racine du projet, après data/download_data.py) :
     python -m training.prepare_data

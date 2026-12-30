@@ -1,0 +1,31 @@
+@startuml cas_utilisation
+' Diagramme de cas d'utilisation - Projet 09 (Groupe 2)
+' Responsable : Fatima Zahraa El Khayati
+left to right direction
+skinparam packageStyle rectangle
+skinparam shadowing false
+skinparam actorStyle awesome
+
+actor "Agriculteur /\njardinier" as U
+actor "Conseiller\nagricole" as C
+U <|-- C
+
+rectangle "Application de diagnostic des maladies des plantes" {
+  usecase "UC1 - Diagnostiquer une feuille\n(photo importée ou caméra)" as UC1
+  usecase "Importer une photo" as IMP
+  usecase "Prendre une photo\navec la caméra" as CAM
+  usecase "UC2 - Consulter le top 3\ndes classes probables" as UC2
+  usecase "UC3 - Lire la fiche de la maladie\n(symptômes, causes, traitements)" as UC3
+  usecase "UC4 - Être averti d'un\ndiagnostic incertain" as UC4
+  usecase "UC5 - Consulter les plantes\net maladies reconnues" as UC5
+}
+
+U --> UC1
+U --> UC3
+U --> UC5
+C --> UC2
+IMP .> UC1 : <<extend>>
+CAM .> UC1 : <<extend>>
+UC1 ..> UC2 : <<include>>
+UC4 .> UC1 : <<extend>>\n(confiance < seuil)
+@enduml

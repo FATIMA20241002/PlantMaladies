@@ -2,7 +2,7 @@
 Dépôt des fiches maladies (data/fiches/*.json).
 
 Projet 09 - Détection de maladies des plantes par image (Groupe 2)
-Responsables : Aya El Ghailani (code) - Ibtissam Dhim (contenu des fiches)
+Responsables : Aya El Ghailani (code) - Ibtissam Dhimen (contenu des fiches)
 """
 
 from __future__ import annotations

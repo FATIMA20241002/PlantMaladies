@@ -20,3 +20,7 @@ models/*.pth
 # Système
 .DS_Store
 Thumbs.db
+
+# Résultats générés
+reports/
+models/*_history.json

@@ -1,0 +1,44 @@
+@startuml sequence_diagnose
+' Diagramme de séquence de POST /plants/diagnose - Projet 09 (Groupe 2)
+' Responsable : Fatima Zahraa El Khayati
+skinparam shadowing false
+autonumber
+
+actor Utilisateur as U
+participant "Interface\nStreamlit" as UI
+participant "API FastAPI\n/plants/diagnose" as API
+participant "ImagePreprocessor" as PRE
+participant "TorchPredictor" as M
+participant "UncertaintyPolicy" as POL
+participant "DiseaseInfoRepository" as REP
+
+U -> UI : importe ou prend une photo,\nclique « Diagnostiquer »
+UI -> API : POST /plants/diagnose (multipart)
+alt type non JPEG/PNG ou fichier vide
+  API --> UI : 400 Bad Request
+else fichier > 5 Mo
+  API --> UI : 413 Content Too Large
+else
+  API -> PRE : load(octets)
+  alt image illisible ou trop petite
+    PRE --> API : InvalidImageError
+    API --> UI : 422 Unprocessable Content
+  else image valide
+    PRE --> API : image RGB
+    API -> PRE : to_array(image)
+    PRE --> API : tenseur 1 x 3 x 224 x 224
+    API -> M : predict(tenseur)
+    M --> API : classes triées par probabilité
+    API -> POL : is_uncertain(top1, top2)
+    POL --> API : uncertain
+    API -> REP : name(classe)
+    REP --> API : nom lisible
+    API --> UI : 200 DiagnosisResult\n(classe, confiance, top 3, uncertain)
+    UI -> API : GET /plants/info/{classe}
+    API -> REP : get(classe)
+    REP --> API : fiche
+    API --> UI : 200 DiseaseInfo
+  end
+end
+UI --> U : diagnostic, barre de confiance, top 3,\nbandeau « incertain », fiche maladie
+@enduml

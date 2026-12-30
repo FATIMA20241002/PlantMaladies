@@ -2,7 +2,7 @@
 Jeu de données PyTorch lu depuis les fichiers data/splits/*.csv, et transformations.
 
 Projet 09 - Détection de maladies des plantes par image (Groupe 2)
-Responsable : Ibtissam Dhim (Data / modèle)
+Responsable : Ibtissam Dhimen (Data / modèle)
 """
 
 from __future__ import annotations

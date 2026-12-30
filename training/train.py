@@ -2,7 +2,7 @@
 Entraînement par transfert d'apprentissage (MobileNetV2 ou EfficientNet-B0).
 
 Projet 09 - Détection de maladies des plantes par image (Groupe 2)
-Responsable : Ibtissam Dhim (Data / modèle)
+Responsable : Ibtissam Dhimen (Data / modèle)
 
   Phase 1 : backbone gelé, seule la tête de classification apprend (Adam, lr = 1e-3).
   Phase 2 : dégel des derniers blocs (lr = 1e-5), early stopping sur la perte de validation.
