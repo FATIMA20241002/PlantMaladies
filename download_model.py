@@ -8,7 +8,7 @@ Le fichier .pt est trop lourd pour Git : il est publié une fois dans une Releas
 (ex. tag v1.0) puis téléchargé par chaque membre et par Docker.
 
 Utilisation :
-    python download_model.py --url https://github.com/FATIMA20241002/PlantMaladies/releases/download/v1.0/mobilenetv2_v1.0.pt
+    python download_model.py --url https://github.com/FATIMA20241002/PlantMaladies/releases/download/v1.0/efficientnetb0_v1.0.pt
     # ou : MODEL_URL=<url> python download_model.py
 """
 

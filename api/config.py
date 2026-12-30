@@ -15,10 +15,10 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8", extra="ignore")
 
     # "dummy" = modèle factice (développement et tests), sinon chemin du fichier .pt
-    model_path: str = "models/mobilenetv2_v1.0.pt"
+    model_path: str = "models/efficientnetb0_v1.0.pt"
     model_card_path: str = "models/model_card.json"
     fiches_dir: str = "data/fiches"
-    uncertainty_threshold: float = Field(0.6, ge=0.0, le=1.0)
+    uncertainty_threshold: float = Field(0.76, ge=0.0, le=1.0)
     uncertainty_margin: float = Field(0.15, ge=0.0, le=1.0)
     max_upload_mb: float = Field(5.0, gt=0)
 

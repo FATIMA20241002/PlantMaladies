@@ -1,0 +1,42 @@
+{
+  "model_version": "efficientnetb0-v1.0",
+  "arch": "efficientnet_b0",
+  "date": "2026-12-30",
+  "test": {
+    "n": 4098,
+    "f1_macro": 0.9644,
+    "accuracy": 0.9678,
+    "f1_par_classe": {
+      "Apple___Apple_scab": 0.9895,
+      "Apple___Black_rot": 0.9947,
+      "Apple___Cedar_apple_rust": 0.988,
+      "Apple___healthy": 0.998,
+      "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": 0.9231,
+      "Corn_(maize)___Common_rust_": 0.9972,
+      "Corn_(maize)___Northern_Leaf_Blight": 0.9595,
+      "Corn_(maize)___healthy": 1.0,
+      "Potato___Early_blight": 0.99,
+      "Potato___Late_blight": 0.9571,
+      "Potato___healthy": 0.9388,
+      "Tomato___Bacterial_spot": 0.9549,
+      "Tomato___Early_blight": 0.8533,
+      "Tomato___Late_blight": 0.9376,
+      "Tomato___Leaf_Mold": 0.9754,
+      "Tomato___Septoria_leaf_spot": 0.9658,
+      "Tomato___Spider_mites Two-spotted_spider_mite": 0.9553,
+      "Tomato___Target_Spot": 0.934,
+      "Tomato___Tomato_Yellow_Leaf_Curl_Virus": 0.9861,
+      "Tomato___Tomato_mosaic_virus": 0.9655,
+      "Tomato___healthy": 0.9896
+    },
+    "uncertain_rate": 0.0598
+  },
+  "uncertainty": {
+    "threshold": 0.76,
+    "margin": 0.15,
+    "correct_flagged": 0.04887881078357269,
+    "errors_caught": 0.6171875
+  },
+  "inference_ms_cpu": 36.6,
+  "model_size_mb": 16.4
+}

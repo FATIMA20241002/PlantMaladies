@@ -1,0 +1,185 @@
+{
+  "args": {
+    "arch": "mobilenet_v2",
+    "splits_dir": "/content/PlantMaladies/data/splits",
+    "out_dir": "/content/PlantMaladies/models",
+    "version": "1.0",
+    "epochs_head": "8",
+    "epochs_finetune": "10",
+    "lr_head": "0.001",
+    "lr_finetune": "1e-05",
+    "unfreeze_blocks": "3",
+    "patience": "3",
+    "batch_size": "64",
+    "workers": "2",
+    "seed": "42",
+    "limit_per_class": "None",
+    "no_pretrained": "False",
+    "no_class_weights": "False"
+  },
+  "history": [
+    {
+      "phase": "phase 1 - tête",
+      "epoch": 1,
+      "train_loss": 1.175189746224897,
+      "train_acc": 0.7757204874731942,
+      "val_loss": 0.5492542084540162,
+      "val_acc": 0.8840615084207957,
+      "seconds": 103.9
+    },
+    {
+      "phase": "phase 1 - tête",
+      "epoch": 2,
+      "train_loss": 0.5202211114666166,
+      "train_acc": 0.869030807050578,
+      "val_loss": 0.37977367606762347,
+      "val_acc": 0.9067610446668294,
+      "seconds": 100.6
+    },
+    {
+      "phase": "phase 1 - tête",
+      "epoch": 3,
+      "train_loss": 0.39938728193108447,
+      "train_acc": 0.8880694596997751,
+      "val_loss": 0.3250612793069752,
+      "val_acc": 0.9162802050280693,
+      "seconds": 102.3
+    },
+    {
+      "phase": "phase 1 - tête",
+      "epoch": 4,
+      "train_loss": 0.35036623942764106,
+      "train_acc": 0.8975887860243736,
+      "val_loss": 0.28037311012538646,
+      "val_acc": 0.921161825726141,
+      "seconds": 98.2
+    },
+    {
+      "phase": "phase 1 - tête",
+      "epoch": 5,
+      "train_loss": 0.3164654198954673,
+      "train_acc": 0.9031853130393849,
+      "val_loss": 0.2523622519490308,
+      "val_acc": 0.9245789602147914,
+      "seconds": 102.9
+    },
+    {
+      "phase": "phase 1 - tête",
+      "epoch": 6,
+      "train_loss": 0.2981929385569799,
+      "train_acc": 0.9077357602385062,
+      "val_loss": 0.24894373374928605,
+      "val_acc": 0.9270197705638272,
+      "seconds": 101.8
+    },
+    {
+      "phase": "phase 1 - tête",
+      "epoch": 7,
+      "train_loss": 0.27561200855198414,
+      "train_acc": 0.9156859668392698,
+      "val_loss": 0.22658432242209361,
+      "val_acc": 0.9314132291920918,
+      "seconds": 104.1
+    },
+    {
+      "phase": "phase 1 - tête",
+      "epoch": 8,
+      "train_loss": 0.2711665569828721,
+      "train_acc": 0.9130184633087505,
+      "val_loss": 0.21917610255672765,
+      "val_acc": 0.9321454722968026,
+      "seconds": 102.4
+    },
+    {
+      "phase": "phase 2 - fine-tuning",
+      "epoch": 1,
+      "train_loss": 0.2463036105313419,
+      "train_acc": 0.9185626863329672,
+      "val_loss": 0.1960416827093417,
+      "val_acc": 0.9392238223090066,
+      "seconds": 103.3
+    },
+    {
+      "phase": "phase 2 - fine-tuning",
+      "epoch": 2,
+      "train_loss": 0.22940092127569686,
+      "train_acc": 0.9245776452743344,
+      "val_loss": 0.18047634134266738,
+      "val_acc": 0.9416646326580425,
+      "seconds": 104.0
+    },
+    {
+      "phase": "phase 2 - fine-tuning",
+      "epoch": 3,
+      "train_loss": 0.20544969232469318,
+      "train_acc": 0.9304879962341127,
+      "val_loss": 0.1652074956601175,
+      "val_acc": 0.9465462533561142,
+      "seconds": 105.5
+    },
+    {
+      "phase": "phase 2 - fine-tuning",
+      "epoch": 4,
+      "train_loss": 0.19569545549758152,
+      "train_acc": 0.9335216277001935,
+      "val_loss": 0.15929906892406012,
+      "val_acc": 0.946058091286307,
+      "seconds": 108.3
+    },
+    {
+      "phase": "phase 2 - fine-tuning",
+      "epoch": 5,
+      "train_loss": 0.19035770862903348,
+      "train_acc": 0.9358230032951514,
+      "val_loss": 0.15347527214898807,
+      "val_acc": 0.9477666585306321,
+      "seconds": 107.1
+    },
+    {
+      "phase": "phase 2 - fine-tuning",
+      "epoch": 6,
+      "train_loss": 0.18228970057539465,
+      "train_acc": 0.9388043307704378,
+      "val_loss": 0.14101530213579658,
+      "val_acc": 0.9541127654381255,
+      "seconds": 101.9
+    },
+    {
+      "phase": "phase 2 - fine-tuning",
+      "epoch": 7,
+      "train_loss": 0.17647576213702915,
+      "train_acc": 0.9390658507244103,
+      "val_loss": 0.14169988933453007,
+      "val_acc": 0.9546009275079327,
+      "seconds": 104.6
+    },
+    {
+      "phase": "phase 2 - fine-tuning",
+      "epoch": 8,
+      "train_loss": 0.16573343563044918,
+      "train_acc": 0.9416287462733407,
+      "val_loss": 0.13140282177056156,
+      "val_acc": 0.9548450085428363,
+      "seconds": 104.5
+    },
+    {
+      "phase": "phase 2 - fine-tuning",
+      "epoch": 9,
+      "train_loss": 0.15762107099279138,
+      "train_acc": 0.9450808096657775,
+      "val_loss": 0.12703424618537293,
+      "val_acc": 0.9577739809616793,
+      "seconds": 102.9
+    },
+    {
+      "phase": "phase 2 - fine-tuning",
+      "epoch": 10,
+      "train_loss": 0.15069893526961736,
+      "train_acc": 0.9475914012239134,
+      "val_loss": 0.12417006585715393,
+      "val_acc": 0.959726629240908,
+      "seconds": 105.6
+    }
+  ],
+  "train_minutes": 31.1
+}
