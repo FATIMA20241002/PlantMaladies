@@ -28,7 +28,8 @@ plant-disease-app/
 ├── ui/           app.py (Streamlit)
 ├── training/     prepare_data.py, dataset.py, train.py, evaluate.py
 ├── data/         download_data.py, fiches/*.json, splits/*.csv, real_photos/, hors_sujet/
-├── models/       mobilenetv2_v1.0.pt (Release GitHub), model_card.json
+├── models/       efficientnetb0_v1.0.pt (Release GitHub), model_card.json
+├── reports/      matrices de confusion, F1 par classe, métriques
 ├── notebooks/    01_exploration, 02_training, 03_evaluation
 ├── tests/        test_api.py, test_core.py, test_training.py
 ├── docs/         uml/ (PlantUML + images), cahier des charges, rapport
@@ -69,17 +70,37 @@ cloner le dépôt, télécharger les données, puis exécuter. Ou en ligne de co
 ```bash
 python -m training.train --arch mobilenet_v2
 python -m training.train --arch efficientnet_b0
-python -m training.evaluate --model models/mobilenetv2_v1.0.pt \
+python -m training.evaluate --model models/efficientnetb0_v1.0.pt \
     --real-dir data/real_photos --ood-dir data/hors_sujet --write-card
 ```
 
 `evaluate` calcule le F1 par classe, la matrice de confusion, le temps d'inférence et le **seuil
 d'incertitude** conseillé, à recopier dans `.env` (`UNCERTAINTY_THRESHOLD`).
-Le modèle retenu est publié dans une Release GitHub puis récupéré avec :
+Le modèle retenu, **EfficientNet-B0**, est publié dans une Release GitHub puis récupéré avec :
 
 ```bash
-python download_model.py --url https://github.com/FATIMA20241002/PlantMaladies/releases/download/v1.0/mobilenetv2_v1.0.pt
+python download_model.py --url https://github.com/FATIMA20241002/PlantMaladies/releases/download/v1.0/efficientnetb0_v1.0.pt
 ```
+
+## Résultats
+
+Deux modèles entraînés sur Google Colab, évalués sur le jeu de test (4 098 images jamais vues à
+l'entraînement) :
+
+| Modèle | F1 macro | Exactitude | Temps d'inférence (CPU) | Taille |
+|---|---|---|---|---|
+| **EfficientNet-B0 (retenu)** | **0,964** | **96,8 %** | 36,6 ms | 16,4 Mo |
+| MobileNetV2 | 0,950 | 95,7 % | **23,9 ms** | **9,2 Mo** |
+
+- **Choix** : EfficientNet-B0 a le meilleur F1 macro et reste très en dessous de la limite de 1 s par image.
+- **Classe la plus faible** : Tomate - Alternariose (`Tomato___Early_blight`), F1 de 0,85.
+- **Seuil d'incertitude** : 0,76. Sur le jeu de validation, la règle d'incertitude signale 62 % des
+  erreurs, et 5 % des bonnes réponses à tort. Les 38 % d'erreurs restantes ne sont pas signalées.
+- **Matrice de confusion** : [reports/confusion_efficientnetb0-v1.0.png](reports/confusion_efficientnetb0-v1.0.png)
+  (autres graphiques et métriques dans [reports/](reports/)).
+
+> **À faire** : l'évaluation sur des photos réelles, prises au champ. Les résultats ci-dessus ne
+> concernent que des photos de laboratoire (PlantVillage).
 
 ## 3. Lancer l'application
 
@@ -114,20 +135,20 @@ Exemple de réponse de `/plants/diagnose` :
   "prediction": "Tomato___Late_blight",
   "label": "Tomate - Mildiou",
   "healthy": false,
-  "confidence": 0.93,
+  "confidence": 0.9974,
   "uncertain": false,
   "message": "Maladie probable détectée. Consultez la fiche et demandez l'avis d'un expert avant tout traitement.",
   "top3": [
-    {"class": "Tomato___Late_blight", "label": "Tomate - Mildiou", "confidence": 0.93},
-    {"class": "Tomato___Early_blight", "label": "Tomate - Alternariose", "confidence": 0.05},
-    {"class": "Tomato___healthy", "label": "Tomate - Feuille saine", "confidence": 0.01}
+    {"class": "Tomato___Late_blight", "label": "Tomate - Mildiou", "confidence": 0.9974},
+    {"class": "Tomato___Early_blight", "label": "Tomate - Alternariose", "confidence": 0.0011},
+    {"class": "Tomato___Tomato_Yellow_Leaf_Curl_Virus", "label": "Tomate - Virus de l'enroulement jaune (TYLCV)", "confidence": 0.0005}
   ],
-  "model_version": "mobilenetv2-v1.0",
-  "inference_ms": 84
+  "model_version": "efficientnetb0-v1.0",
+  "inference_ms": 175
 }
 ```
 
-**Règle d'incertitude** : `uncertain = true` si la confiance est sous le seuil (0,6 par défaut,
+**Règle d'incertitude** : `uncertain = true` si la confiance est sous le seuil (0,76 par défaut,
 calibré sur la validation) ou si l'écart entre les deux premières classes est inférieur à 0,15.
 
 ## Tests
@@ -154,5 +175,5 @@ fusion dans `main`, chacune commite son propre travail.
 ## Limites
 
 PlantVillage contient des photos de feuilles isolées sur fond uni, prises en laboratoire : les
-performances baissent sur des photos prises au champ. Cette baisse est mesurée avec les photos
-réelles de l'équipe (`data/real_photos/`) et présentée dans le rapport.
+performances devraient baisser sur des photos prises au champ. Cette baisse **reste à mesurer** avec
+des photos réelles prises par l'équipe (`data/real_photos/`, encore vide).
