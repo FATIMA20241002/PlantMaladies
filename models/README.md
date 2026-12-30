@@ -9,4 +9,4 @@
 Les fichiers `.pt` ne sont pas versionnés dans Git (trop lourds) : ils sont publiés dans les
 Releases GitHub et récupérés avec `python download_model.py --url <lien>`.
 
-Responsable : Ibtissam Dhim.
+Responsable : Ibtissam Dhimen.

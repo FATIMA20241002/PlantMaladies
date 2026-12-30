@@ -1,4 +1,4 @@
-# Tâche 1 - Ibtissam Dhim : télécharger PlantVillage et écrire download_data.py
+# Tâche 1 - Ibtissam Dhimen : télécharger PlantVillage et écrire download_data.py
 
 ## Contenu
 - `data/download_data.py` : télécharge uniquement les classes utiles depuis le dépôt GitHub de PlantVillage (pas les 54 000 images).

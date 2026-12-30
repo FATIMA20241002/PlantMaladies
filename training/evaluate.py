@@ -2,7 +2,7 @@
 Évaluation d'un modèle entraîné + calibration du seuil d'incertitude + model card.
 
 Projet 09 - Détection de maladies des plantes par image (Groupe 2)
-Responsable : Ibtissam Dhim (Data / modèle)
+Responsable : Ibtissam Dhimen (Data / modèle)
 
 Utilisation :
     python -m training.evaluate --model models/mobilenetv2_v1.0.pt

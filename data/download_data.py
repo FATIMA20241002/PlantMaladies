@@ -1,7 +1,7 @@
 """
 download_data.py - Téléchargement du jeu de données PlantVillage
 Projet 09 : Détection de maladies des plantes par image (Groupe 2)
-Responsable : Ibtissam Dhim (Data / modèle) - Tâche 1, semaine 1
+Responsable : Ibtissam Dhimen (Data / modèle) - Tâche 1, semaine 1
 
 Source  : PlantVillage (Hughes & Salathé, 2015), dépôt GitHub spMohanty/PlantVillage-Dataset
 Licence : CC BY-SA 4.0 (à citer dans le README du projet)

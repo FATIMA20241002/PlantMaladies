@@ -8,4 +8,4 @@
 
 La logique est dans `training/` (testée) ; les notebooks l'appellent et affichent les résultats.
 
-Responsable : Ibtissam Dhim.
+Responsable : Ibtissam Dhimen.

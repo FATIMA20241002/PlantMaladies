@@ -1,6 +1,6 @@
 # Détection de maladies des plantes par image
 
-**Projet 09 - Groupe 2** : Ibtissam Dhim · Aya El Ghailani · Fatima Zahraa El Khayati
+**Projet 09 - Groupe 2** : Ibtissam Dhimen · Aya El Ghailani · Fatima Zahraa El Khayati
 **Encadrant** : Othman Yedri Bakkali
 
 Application web qui diagnostique une maladie foliaire à partir de la photo d'une feuille
@@ -144,7 +144,7 @@ vrai modèle PyTorch, fiches maladies, découpage des données.
 
 | Membre | Rôle | Fichiers principaux |
 |---|---|---|
-| Ibtissam Dhim | Data / modèle | `data/download_data.py`, `data/fiches/`, `training/`, `core/models.py`, `notebooks/` |
+| Ibtissam Dhimen | Data / modèle | `data/download_data.py`, `data/fiches/`, `training/`, `core/models.py`, `notebooks/` |
 | Aya El Ghailani | Backend | `api/`, `core/preprocessing.py`, `core/predictor.py`, `core/uncertainty.py`, `tests/` |
 | Fatima Zahraa El Khayati | Chef de projet / DevOps + interface | `ui/app.py`, Docker, `docs/uml/`, `download_model.py`, README |
 

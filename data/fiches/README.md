@@ -11,4 +11,4 @@ Un fichier JSON par classe (21), nommé comme la classe PlantVillage, par exempl
 | `source` | page PlantVillage (Penn State) de la plante |
 | `avertissement` | rappel : demander l'avis d'un technicien avant tout traitement |
 
-Responsable : Ibtissam Dhim.
+Responsable : Ibtissam Dhimen.
