@@ -99,8 +99,17 @@ l'entraînement) :
 - **Matrice de confusion** : [reports/confusion_efficientnetb0-v1.0.png](reports/confusion_efficientnetb0-v1.0.png)
   (autres graphiques et métriques dans [reports/](reports/)).
 
-> **À faire** : l'évaluation sur des photos réelles, prises au champ. Les résultats ci-dessus ne
-> concernent que des photos de laboratoire (PlantVillage).
+### Hors laboratoire (EfficientNet-B0)
+
+| Jeu d'images | Exactitude | Signalées incertaines |
+|---|---|---|
+| Laboratoire : test PlantVillage (4 098) | 96,8 % | - |
+| Photos au champ : PlantDoc (140, 16 classes sur 21) | **20,7 %** | 64,3 % |
+| Images hors sujet (5) | - | 3 sur 5 (objectif : toutes) |
+
+Le modèle n'est donc **pas fiable sur des photos prises au champ** (voir [Limites](#limites)).
+Les photos ne sont pas dans le dépôt : source, licence (CC BY 4.0) et correspondance des classes dans
+[data/real_photos/README.md](data/real_photos/README.md).
 
 ## 3. Lancer l'application
 
@@ -175,5 +184,14 @@ fusion dans `main`, chacune commite son propre travail.
 ## Limites
 
 PlantVillage contient des photos de feuilles isolées sur fond uni, prises en laboratoire : les
-performances devraient baisser sur des photos prises au champ. Cette baisse **reste à mesurer** avec
-des photos réelles prises par l'équipe (`data/real_photos/`, encore vide).
+performances s'effondrent sur des photos prises au champ (fond chargé, lumière naturelle, plusieurs
+feuilles). Mesures sur 140 photos de PlantDoc, qui ne sont pas des photos de l'équipe :
+
+- **Exactitude** : 20,7 %, contre 96,8 % en laboratoire.
+- **Règle d'incertitude** : elle signale 64,3 % des photos, mais un diagnostic présenté comme sûr
+  n'est correct que 19 fois sur 50.
+- **Classes jamais reconnues** : 7 sur 16, dont Tomate saine, Rouille commune du maïs et Rouille du pommier.
+- **Images hors sujet** : 2 sur 5 reçoivent un diagnostic présenté comme sûr.
+
+Ces effectifs sont petits (140 photos, 5 images hors sujet) : ce sont des ordres de grandeur. Piste
+d'amélioration : ajouter des photos prises au champ à l'entraînement, différentes de ces 140 photos de test.

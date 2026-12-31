@@ -17,6 +17,11 @@ data/processed/
 models/*.pt
 models/*.pth
 
+# Photos de test (seuls les README et la licence sont versionnés)
+data/real_photos/*/
+data/hors_sujet/*
+!data/hors_sujet/README.md
+
 # Système
 .DS_Store
 Thumbs.db

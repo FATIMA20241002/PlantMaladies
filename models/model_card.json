@@ -2,7 +2,7 @@
   "model_version": "efficientnetb0-v1.0",
   "file": "efficientnetb0_v1.0.pt",
   "arch": "efficientnet_b0",
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "data": "PlantVillage (CC BY-SA 4.0) - 4 espèces, 21 classes, découpage stratifié 70/15/15 (graine 42)",
   "classes": [
     "Apple___Apple_scab",
@@ -30,7 +30,16 @@
   "metrics": {
     "f1_macro_test": 0.9644,
     "accuracy_test": 0.9678,
-    "inference_ms_cpu": 36.6
+    "inference_ms_cpu": 36.6,
+    "photos_reelles": {
+      "n": 140,
+      "accuracy": 0.2071,
+      "uncertain_rate": 0.6429
+    },
+    "hors_sujet": {
+      "n": 5,
+      "signalees_incertaines": 0.6
+    }
   },
   "uncertainty_threshold": 0.76,
   "uncertainty_margin": 0.15,
