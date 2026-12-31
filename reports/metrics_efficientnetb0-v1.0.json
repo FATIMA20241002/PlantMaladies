@@ -1,7 +1,7 @@
 {
   "model_version": "efficientnetb0-v1.0",
   "arch": "efficientnet_b0",
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "test": {
     "n": 4098,
     "f1_macro": 0.9644,
@@ -38,5 +38,14 @@
     "errors_caught": 0.6171875
   },
   "inference_ms_cpu": 36.6,
-  "model_size_mb": 16.4
+  "model_size_mb": 16.4,
+  "photos_reelles": {
+    "n": 140,
+    "accuracy": 0.2071,
+    "uncertain_rate": 0.6429
+  },
+  "hors_sujet": {
+    "n": 5,
+    "signalees_incertaines": 0.6
+  }
 }
